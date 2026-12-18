@@ -1,8 +1,6 @@
 # NOVARA
 
-\<p align="center">
-&#x20; \<img src="assets/novara-icon.png" width="190" alt="NOVARA Launcher Icon">
-\</p>
+\<p align="center">   \<img src="assets/novara-icon.png" width="190" alt="NOVARA Launcher Icon"> \</p>
 
 \<h2 align="center">NOVARA\</h2>
 
@@ -10,7 +8,7 @@
 
 \<p align="center">   A new way to experience Minecraft Java Edition. \</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/STATUS-PLANNING-8B5CF6?style=flat-square](https://img.shields.io/badge/STATUS-PLANNING-8B5CF6?style=flat-square)">   \<img src="[https://img.shields.io/badge/TARGET-2027-6366F1?style=flat-square](https://img.shields.io/badge/TARGET-2027-6366F1?style=flat-square)">   \<img src="[https://img.shields.io/badge/PLATFORM-CROSS--PLATFORM-64748B?style=flat-square](https://img.shields.io/badge/PLATFORM-CROSS--PLATFORM-64748B?style=flat-square)"> \</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/STATUS-PLANNING-8B5CF6?style=flat-square](https://img.shields.io/badge/STATUS-PLANNING-8B5CF6?style=flat-square)" alt="Project Status: Planning">   \<img src="[https://img.shields.io/badge/TARGET-2027-6366F1?style=flat-square](https://img.shields.io/badge/TARGET-2027-6366F1?style=flat-square)" alt="Target: 2027">   \<img src="[https://img.shields.io/badge/PLATFORM-CROSS--PLATFORM-64748B?style=flat-square](https://img.shields.io/badge/PLATFORM-CROSS--PLATFORM-64748B?style=flat-square)" alt="Cross-platform"> \</p>
 
 ---
 
